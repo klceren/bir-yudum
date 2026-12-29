@@ -1,0 +1,12 @@
+name = "bir-yudum-bildirim"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "CIHAZ"
+class_name = "Cihaz"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Cihaz"]
